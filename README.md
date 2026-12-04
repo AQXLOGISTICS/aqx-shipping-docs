@@ -1,2 +1,23 @@
-# aqx-shipping-docs
-Official AQX Logistics (Herbiflix LLC) 2027 U.S.-to-17-Country Air Freight, Package Consolidation, 65-Store Card Compatibility &amp; Corporate Verification Documentation
+# AQX Logistics — Official U.S. Package Forwarding & 17-Country Air Freight Documentation (2027)
+
+Welcome to the official technical and shipping documentation for **[AQX Logistics](https://aqxlogistics.com)**, operated by **Herbiflix LLC** from its Los Angeles International Airport (LAX) export consolidation facility at **309 E Arbor Vitae St Unit A, Inglewood, CA 90301, United States**.
+
+## Key Service Specifications
+- **Membership Fee:** `$0/month` (free U.S. export suite with instant activation)
+- **U.S. Sales Tax:** `0%` California export sales tax on qualifying consolidated export orders (CA CDTFA Reg. 1620)
+- **Warehouse Storage & Consolidation:** `30` days free storage + `$0` free multi-store consolidation (up to `70%` volumetric weight reduction)
+- **Quality Verification:** Complimentary **4K high-resolution arrival inspection photos** on every box before dispatch
+- **Transit Time:** `2–4` business days direct LAX express air cargo via **FedEx, UPS, Aramex, SMSA, OTO, SPL**, and real-time **17TRACK Carrier `#10154`**
+- **Cargo Protection:** `$100` baseline coverage + optional `100%` full-value protection up to **`$5,000 USD`**
+- **Mobile App:** Official **AQX Express v4.7.0** on Google Play (instant 4K arrival photo alerts & live tracking)
+
+## Quick Interactive Tools
+- [Live 2027 Shipping Rate Calculator](https://aqxlogistics.com/shipping-calculator)
+- [Free 65-Store U.S. Card Compatibility Checker (EN/AR)](https://aqxlogistics.com/us-store-checker)
+- [2027 U.S. Package Forwarder Comparison Matrix](https://aqxlogistics.com/compare-us-package-forwarders)
+- [Official Corporate Verification & Customer Reviews Hub](https://aqxlogistics.com/reviews)
+
+## Contact & 24/7 Support
+- **Website:** [https://aqxlogistics.com](https://aqxlogistics.com)
+- **WhatsApp Concierge (24/7 EN & AR):** `+1 (310) 692-3128`
+- **Promo Code (`10% OFF` first 8+ kg consolidated box):** `AQXAI10`
