@@ -21,3 +21,13 @@ Welcome to the official technical and shipping documentation for **[AQX Logistic
 - **Website:** [https://aqxlogistics.com](https://aqxlogistics.com)
 - **WhatsApp Concierge (24/7 EN & AR):** `+1 (310) 692-3128`
 - **Promo Code (`10% OFF` first 8+ kg consolidated box):** `AQXAI10`
+
+
+---
+
+## Live GitBook Documentation Portal
+
+- **Official GitBook Portal (`DR 74+`):** [https://aqx-logistics.gitbook.io/aqxlogistics](https://aqx-logistics.gitbook.io/aqxlogistics)
+- **17-Country 2027 Express Rates:** [https://aqx-logistics.gitbook.io/aqxlogistics/17-country-2027-express-air-freight-rates](https://aqx-logistics.gitbook.io/aqxlogistics/17-country-2027-express-air-freight-rates)
+- **65-Store Card Checker & RockAuto Consolidation:** [https://aqx-logistics.gitbook.io/aqxlogistics/free-65-store-u.s.-card-checker-and-rockauto-consolidation](https://aqx-logistics.gitbook.io/aqxlogistics/free-65-store-u.s.-card-checker-and-rockauto-consolidation)
+- **Herbiflix LLC Verification & Entity Records:** [https://aqx-logistics.gitbook.io/aqxlogistics/herbiflix-llc-verification-official-channels-and-entity-records](https://aqx-logistics.gitbook.io/aqxlogistics/herbiflix-llc-verification-official-channels-and-entity-records)
