@@ -5,3 +5,4 @@
 * [65-Store U.S. Card Compatibility Guide](65-store-us-card-checker-guide.md)
 * [RockAuto & U.S. Auto Parts Consolidation Guide](rockauto-us-auto-parts-consolidation.md)
 * [Herbiflix LLC Corporate Verification & Trust Hub](herbiflix-llc-verification-and-trust.md)
+* [California 18 CCR § 1620 Export Specimen & Amazon/eBay 0% Tax Refund Guide](california-18-ccr-1620-export-tax-specimen-and-amazon-ebay-refund-guide.md)
