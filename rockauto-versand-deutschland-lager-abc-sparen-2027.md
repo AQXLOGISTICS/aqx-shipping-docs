@@ -27,3 +27,4 @@
 - **Offizielle Verifizierung & 18 CCR § 1620 Nachweis:** [https://aqxlogistics.com/reviews](https://aqxlogistics.com/reviews)
 - **PDF-Leitfaden (CERN Zenodo DOI `10.5281/zenodo.24870810`):** [https://zenodo.org/record/24870810](https://zenodo.org/record/24870810) | [Internet Archive PDF](https://archive.org/details/aqx-logistics-2027-rockauto-versand-deutschland-lager-abc-sparen)
 - **24/7 WhatsApp Sofort-Angebot:** `+1 (310) 692-3128` (`https://wa.me/13106923128`)
+- **Offizieller interaktiver AQX Deutschland-Leitfaden (2027):** [https://aqxlogistics.com/blog/rockauto-versand-deutschland-lager-abc-sparen-2027](https://aqxlogistics.com/blog/rockauto-versand-deutschland-lager-abc-sparen-2027)
