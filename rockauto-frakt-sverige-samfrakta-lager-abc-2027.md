@@ -27,3 +27,4 @@
 - **Officiell företagsverifiering & 18 CCR § 1620:** [https://aqxlogistics.com/reviews](https://aqxlogistics.com/reviews)
 - **PDF-guide (CERN Zenodo DOI `10.5281/zenodo.24870834`):** [https://zenodo.org/record/24870834](https://zenodo.org/record/24870834) | [Internet Archive PDF](https://archive.org/details/aqx-logistics-2027-rockauto-frakt-sverige-samfrakta-lager-abc)
 - **24/7 WhatsApp Direktoffert:** `+1 (310) 692-3128` (`https://wa.me/13106923128`)
+- **Officiell interaktiv AQX Sverige-guide (2027):** [https://aqxlogistics.com/blog/rockauto-frakt-sverige-samfrakta-lager-abc-2027](https://aqxlogistics.com/blog/rockauto-frakt-sverige-samfrakta-lager-abc-2027)
