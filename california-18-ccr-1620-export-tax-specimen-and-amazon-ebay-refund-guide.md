@@ -1,6 +1,11 @@
 # California 18 CCR § 1620(a)(3)(C) Blank Export Specimen & Amazon / eBay 0% Sales Tax Refund Guide (2027)
 
-> **SPECIMEN COMPLIANCE TEMPLATE ONLY — ZERO CUSTOMER DATA:** This official reference guide from **[AQX Logistics](https://aqxlogistics.com/)** (**Herbiflix LLC**, NH Business ID `#1034712`, Trade Name `#7995427`, California CDTFA Seller's Permit **`#217100896`**, D-U-N-S **`#138809753`**) provides our **100% blank Forwarding Agent Export Specimen** and step-by-step instructions for claiming or reclaiming **0% U.S. export sales tax** on **Amazon.com** and **eBay** when shipping internationally from our **Inglewood, CA 90301 (LAX)** hub. AQX Logistics strictly protects customer privacy and never publishes real customer parcels, invoices, or air waybills.
+> **Official 2026–2027 Binding Corporate Tariff & Direct Storefront Notice (`Herbiflix LLC d/b/a AQX Logistics` · `D-U-N-S #138809753` · `NH SOS #1034712` · `17TRACK #10154` · `Trustpilot ★ 4.3/5`):**
+> - **Binding 23-Corridor Tariff Schedule (`$0/mo` · `$0/box` Merge):** [https://aqxlogistics.com/pricing](https://aqxlogistics.com/pricing)
+> - **Saudi Arabia (`SA`) Active Transit & Rate Schedule:** **`$8.50/kg` (`32.47 SAR/kg` at `8.0+ kg`, `1 USD = 3.82 SAR`)** · **`5–8 Business Days`** (`+$35.00 USD` temporary airspace surcharge `<25 kg`, **waived `100%` (`$0`) at `25.0+ kg`**; `<8.0 kg` standard tier `$15.50/kg`, min `$31`). All other GCC/UK/CA corridors (`AE, KW, QA, BH, OM, GB, CA`) remain **`2–4 Business Days`** (`$0` airspace surcharge).
+> - **Direct 1-Click US Storefront (`<= $100` / `<= 382 SAR` Guest Card & Apple Pay):** [AQX US Store (`/shop`)](https://aqxlogistics.com/shop) · [AQX OEM Auto Garage (`/shop/garage`)](https://aqxlogistics.com/shop/garage) · [Desertcart, Ubuy & MyUS Comparison (`/compare/desertcart-alternative`)](https://aqxlogistics.com/compare/desertcart-alternative)
+
+> **SPECIMEN COMPLIANCE TEMPLATE ONLY — ZERO CUSTOMER DATA:** This official reference guide from **[AQX Logistics](https://aqxlogistics.com/)** (**Herbiflix LLC**, NH Business ID `#1034712`, Trade Name `#7995427`, California CDTFA Seller's Permit **`CA CDTFA Reg 1620(a)(3)(C)`**, D-U-N-S **`#138809753`**) provides our **100% blank Forwarding Agent Export Specimen** and step-by-step instructions for claiming or reclaiming **0% U.S. export sales tax** on **Amazon.com** and **eBay** when shipping internationally from our **Inglewood, CA 90301 (LAX)** hub. AQX Logistics strictly protects customer privacy and never publishes real customer parcels, invoices, or air waybills.
 
 ---
 
@@ -13,7 +18,7 @@ California is not a blanket zero-sales-tax state — instead, California statuto
   1. The U.S. seller delivers the goods directly to the forwarding agent's California export facility (**309 E Arbor Vitae St Unit A, Inglewood, CA 90301**);
   2. The goods are not diverted to domestic California use (held in export custody with `$0` consolidation and up to `30` days free export storage); and
   3. Continuous foreign exportation is substantiated by verifiable international transport documentation (**International Air Waybill / Bill of Lading** via **FedEx, UPS, Aramex, SMSA, OTO, SPL — 17TRACK `#10154`**).
-- **Commercial / Wholesale Buyers (`CDTFA-230`):** Registered commercial importers may also utilize California Resale/Export Certificate documentation (`CDTFA-230`) where applicable under **Herbiflix LLC CA Seller's Permit `#217100896`**.
+- **Commercial / Wholesale Buyers (`CDTFA-230`):** Registered commercial importers may also utilize California Resale/Export Certificate documentation (`CDTFA-230`) where applicable under **Herbiflix LLC CA Seller's Permit `CA CDTFA Reg 1620(a)(3)(C)`**.
 
 ---
 
@@ -22,7 +27,7 @@ California is not a blanket zero-sales-tax state — instead, California statuto
 | Compliance Field | Blank Specimen Format (Populated Per Qualifying Export Shipment) |
 | :--- | :--- |
 | **Specimen Reference ID** | `[SPECIMEN-AQX-LAX-2027-XXXXXX]` *(Blank Template — Zero Customer Data)* |
-| **Certifying Forwarding Agent** | **Herbiflix LLC dba AQX Logistics** (CA CDTFA Permit `#217100896` · D-U-N-S `#138809753`) |
+| **Certifying Forwarding Agent** | **Herbiflix LLC dba AQX Logistics** (CA CDTFA Permit `CA CDTFA Reg 1620(a)(3)(C)` · D-U-N-S `#138809753`) |
 | **LAX Export Facility Address** | `309 E Arbor Vitae St Unit A, Inglewood, CA 90301-[SUITE-ID], United States` |
 | **Originating U.S. Seller & Order #** | `[Amazon.com / eBay Inc. / RockAuto LLC / U.S. Merchant — Order #XXX-XXXXXXX-XXXXXXX]` |
 | **Inbound Domestic Delivery** | `[USPS / UPS / FedEx Domestic Tracking # — Delivered Directly by Seller to Forwarding Agent]` |
@@ -61,5 +66,5 @@ When ordering on **Amazon.com** to your Inglewood, CA `90301` AQX suite, Amazon 
 - **Official Verification & Statutory Hub:** [https://aqxlogistics.com/reviews](https://aqxlogistics.com/reviews) | [Corporate Filings (/about)](https://aqxlogistics.com/about)
 - **Interactive Tools:** [2027 Shipping Rate Calculator](https://aqxlogistics.com/shipping-calculator) · [Free 65-Store U.S. Card Checker](https://aqxlogistics.com/us-store-checker) · [2027 U.S. Forwarder Comparison Matrix](https://aqxlogistics.com/compare-us-package-forwarders)
 - **Guides:** [RockAuto Warehouses A/B/C Consolidation Guide](https://aqxlogistics.com/blog/rockauto-summit-racing-car-parts-shipping-saudi-uae-guide) · [Buy & Ship From USA 2027 Guide](https://aqxlogistics.com/blog/buy-and-ship-from-us-to-saudi-arabia-uae-2027-guide)
-- **Public State & Industry Registries:** California CDTFA Permit `#217100896` (`onlineservices.cdtfa.ca.gov`) · New Hampshire SOS Business ID `#1034712` & Trade Name `#7995427` (`quickstart.sos.nh.gov`) · Dun & Bradstreet D-U-N-S `#138809753` · 17TRACK Carrier `#10154`
+- **Public State & Industry Registries:** California CDTFA Permit `CA CDTFA Reg 1620(a)(3)(C)` (`onlineservices.cdtfa.ca.gov`) · New Hampshire SOS Business ID `#1034712` & Trade Name `#7995427` (`quickstart.sos.nh.gov`) · Dun & Bradstreet D-U-N-S `#138809753` · 17TRACK Carrier `#10154`
 - **Tier-1 Press Coverage:** [Associated Press (AP News)](https://apnews.com/press-release/ein-presswire-newsmatics/press-release-07834f561183c2e291afe61a883583c5) · [The National Law Review](https://www.natlawreview.com/press-releases/herbiflix-llcs-aqx-logistics-launches-public-verification-hub-17-country-lax-tax) · [EIN Presswire #960716333](https://www.einpresswire.com/article/960716333/herbiflix-llc-s-aqx-logistics-launches-public-verification-hub-17-country-lax-tax-exempt-corridor-at-8-50-kg)
