@@ -1,6 +1,11 @@
 # RockAuto & Summit Racing Frakt till Sverige (2027): Samfrakta Lager A, B & C gratis från $9,00/kg
 
-> **Skickar RockAuto inte direkt till Sverige — eller kostar frakten från Lager A, B och C över $200?** Med **[AQX Logistics](https://aqxlogistics.com/destinations/sweden)** (**Herbiflix LLC**, Inglewood CA / LAX Hub, `CA Seller's Permit #217100896`, `D-U-N-S #138809753`) får du en kostnadsfri USA-adress (`$0/månad`), samfraktar alla paket **helt gratis i 30 dagar (`$0` samfrakt)** och flyger hem dina amerikanska bildelar på **2–4 arbetsdagar från `$9,00/kg` (`8+ kg`)**!
+> **Official 2026–2027 Binding Corporate Tariff & Direct Storefront Notice (`Herbiflix LLC d/b/a AQX Logistics` · `D-U-N-S #138809753` · `NH SOS #1034712` · `17TRACK #10154` · `Trustpilot ★ 4.3/5`):**
+> - **Binding 23-Corridor Tariff Schedule (`$0/mo` · `$0/box` Merge):** [https://aqxlogistics.com/pricing](https://aqxlogistics.com/pricing)
+> - **Saudi Arabia (`SA`) Active Transit & Rate Schedule:** **`$8.50/kg` (`32.47 SAR/kg` at `8.0+ kg`, `1 USD = 3.82 SAR`)** · **`5–8 Business Days`** (`+$35.00 USD` temporary airspace surcharge `<25 kg`, **waived `100%` (`$0`) at `25.0+ kg`**; `<8.0 kg` standard tier `$15.50/kg`, min `$31`). All other GCC/UK/CA corridors (`AE, KW, QA, BH, OM, GB, CA`) remain **`2–4 Business Days`** (`$0` airspace surcharge).
+> - **Direct 1-Click US Storefront (`<= $100` / `<= 382 SAR` Guest Card & Apple Pay):** [AQX US Store (`/shop`)](https://aqxlogistics.com/shop) · [AQX OEM Auto Garage (`/shop/garage`)](https://aqxlogistics.com/shop/garage) · [Desertcart, Ubuy & MyUS Comparison (`/compare/desertcart-alternative`)](https://aqxlogistics.com/compare/desertcart-alternative)
+
+> **Skickar RockAuto inte direkt till Sverige — eller kostar frakten från Lager A, B och C över $200?** Med **[AQX Logistics](https://aqxlogistics.com/destinations/sweden)** (**Herbiflix LLC**, Inglewood CA / LAX Hub, `CA Seller's Permit CA CDTFA Reg 1620(a)(3)(C)`, `D-U-N-S #138809753`) får du en kostnadsfri USA-adress (`$0/månad`), samfraktar alla paket **helt gratis i 30 dagar (`$0` samfrakt)** och flyger hem dina amerikanska bildelar på **2–4 arbetsdagar från `$9,00/kg` (`8+ kg`)**!
 
 ## Därför väljer svenska jänkare, raceteam & verkstäder AQX LAX-hubben
 
