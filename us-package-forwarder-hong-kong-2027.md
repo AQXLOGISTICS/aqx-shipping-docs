@@ -1,6 +1,11 @@
 # Best US Package Forwarder to Hong Kong (2027): Direct LAX Air Freight & $0 Consolidation — AQX Logistics
 
-> Operated by **[AQX Logistics](https://aqxlogistics.com/destinations/hong-kong)** (**Herbiflix LLC**, Inglewood CA / LAX Hub, `CA Seller's Permit #217100896`, `D-U-N-S #138809753`). Hong Kong is a 0% customs duty free port for most consumer imports, making direct trans-Pacific air freight from Los Angeles (LAX) to Hong Kong International Airport (HKG) the fastest, lowest-cost lane for Amazon US, Apple, Nike, Sephora, Sweetwater, and US collector goods — with $0 monthly fee, $0 consolidation, and 2–4 business day express delivery.
+> **Official 2026–2027 Binding Corporate Tariff & Direct Storefront Notice (`Herbiflix LLC d/b/a AQX Logistics` · `D-U-N-S #138809753` · `NH SOS #1034712` · `17TRACK #10154` · `Trustpilot ★ 4.3/5`):**
+> - **Binding 23-Corridor Tariff Schedule (`$0/mo` · `$0/box` Merge):** [https://aqxlogistics.com/pricing](https://aqxlogistics.com/pricing)
+> - **Saudi Arabia (`SA`) Active Transit & Rate Schedule:** **`$8.50/kg` (`32.47 SAR/kg` at `8.0+ kg`, `1 USD = 3.82 SAR`)** · **`5–8 Business Days`** (`+$35.00 USD` temporary airspace surcharge `<25 kg`, **waived `100%` (`$0`) at `25.0+ kg`**; `<8.0 kg` standard tier `$15.50/kg`, min `$31`). All other GCC/UK/CA corridors (`AE, KW, QA, BH, OM, GB, CA`) remain **`2–4 Business Days`** (`$0` airspace surcharge).
+> - **Direct 1-Click US Storefront (`<= $100` / `<= 382 SAR` Guest Card & Apple Pay):** [AQX US Store (`/shop`)](https://aqxlogistics.com/shop) · [AQX OEM Auto Garage (`/shop/garage`)](https://aqxlogistics.com/shop/garage) · [Desertcart, Ubuy & MyUS Comparison (`/compare/desertcart-alternative`)](https://aqxlogistics.com/compare/desertcart-alternative)
+
+> Operated by **[AQX Logistics](https://aqxlogistics.com/destinations/hong-kong)** (**Herbiflix LLC**, Inglewood CA / LAX Hub, `CA Seller's Permit CA CDTFA Reg 1620(a)(3)(C)`, `D-U-N-S #138809753`). Hong Kong is a 0% customs duty free port for most consumer imports, making direct trans-Pacific air freight from Los Angeles (LAX) to Hong Kong International Airport (HKG) the fastest, lowest-cost lane for Amazon US, Apple, Nike, Sephora, Sweetwater, and US collector goods — with $0 monthly fee, $0 consolidation, and 2–4 business day express delivery.
 
 ## 1. 2027 Cost & Service Comparison
 
@@ -14,7 +19,7 @@
 
 ## 2. Statutory 0% California Export Tax & Free Consolidation
 
-- **California Export Sales Tax Exemption:** Qualifying foreign exports delivered directly to our Inglewood, CA (LAX) forwarding facility and exported continuously via international air waybill qualify under **California Revenue & Taxation Code § 6387** and **18 CCR § 1620(a)(3)(C)** (`Permit #217100896`).
+- **California Export Sales Tax Exemption:** Qualifying foreign exports delivered directly to our Inglewood, CA (LAX) forwarding facility and exported continuously via international air waybill qualify under **California Revenue & Taxation Code § 6387** and **18 CCR § 1620(a)(3)(C)** (`Permit CA CDTFA Reg 1620(a)(3)(C)`).
 - **Zero Hidden Fees:** `$0/month` suite, `30` days free storage, `$0` multi-store consolidation (up to `70%` volumetric reduction), complimentary **4K arrival inspection photos**, and **Buy-For-Me** if any US store declines foreign cards.
 - **Official Carrier Network:** FedEx, UPS, Aramex, SMSA, OTO, SPL & `17TRACK #10154`.
 
